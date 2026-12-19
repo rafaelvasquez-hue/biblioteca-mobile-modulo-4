@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<testsuite name="WebKit 537.36 (Windows 32)" package="Modulo 4 Redux" timestamp="2026-12-19T03:30:56" id="0" hostname="DESKTOP-9M4EIEV" tests="5" errors="0" failures="0" time="0.005">
+  <properties>
+    <property name="browser.fullName" value="Mozilla/5.0 (win32) AppleWebKit/537.36 (KHTML, like Gecko) jsdom/26.1.0"/>
+  </properties>
+  <testcase name="readingReducer (NgRx / Redux) agrega el libro sin mutar el estado anterior" time="0.004" classname=".readingReducer (NgRx / Redux)"/>
+  <testcase name="readingReducer (NgRx / Redux) inicia con la lista vacía" time="0.001" classname=".readingReducer (NgRx / Redux)"/>
+  <testcase name="readingReducer (NgRx / Redux) conserva el estado ante acciones desconocidas" time="0" classname=".readingReducer (NgRx / Redux)"/>
+  <testcase name="readingReducer (NgRx / Redux) quita la lectura indicada" time="0" classname=".readingReducer (NgRx / Redux)"/>
+  <testcase name="readingReducer (NgRx / Redux) no duplica una lectura" time="0" classname=".readingReducer (NgRx / Redux)"/>
+  <system-out>
+    <![CDATA[
+]]>
+  </system-out>
+  <system-err/>
+</testsuite>

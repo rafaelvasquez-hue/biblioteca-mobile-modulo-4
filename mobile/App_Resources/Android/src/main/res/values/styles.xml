@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AppThemeBase" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#153c50</item>
+        <item name="colorPrimaryDark">#153c50</item>
+        <item name="colorAccent">#176c69</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">#f1f5f9</item>
+    </style>
+
+    <style name="AppTheme" parent="AppThemeBase">
+    </style>
+
+    <style name="NativeScriptToolbarStyleBase" parent="Widget.AppCompat.Toolbar">
+    </style>
+
+</resources>

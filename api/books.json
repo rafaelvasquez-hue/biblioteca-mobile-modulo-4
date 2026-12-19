@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Fundamentos de Python",
+    "author": "Equipo Biblioteca",
+    "category": "Programación"
+  },
+  {
+    "id": 2,
+    "title": "Angular desde cero",
+    "author": "Equipo Biblioteca",
+    "category": "Programación"
+  },
+  {
+    "id": 3,
+    "title": "JavaScript práctico",
+    "author": "Equipo Biblioteca",
+    "category": "Programación"
+  },
+  {
+    "id": 4,
+    "title": "Introducción a Redux",
+    "author": "Equipo Biblioteca",
+    "category": "Programación"
+  },
+  {
+    "id": 5,
+    "title": "Bases de datos con SQLite",
+    "author": "Equipo Biblioteca",
+    "category": "Bases de datos"
+  },
+  {
+    "id": 6,
+    "title": "Diseño de API REST",
+    "author": "Equipo Biblioteca",
+    "category": "Desarrollo web"
+  },
+  {
+    "id": 7,
+    "title": "Bibliotecas digitales",
+    "author": "Equipo Biblioteca",
+    "category": "Bibliotecología"
+  },
+  {
+    "id": 8,
+    "title": "Gestión de la información",
+    "author": "Equipo Biblioteca",
+    "category": "Bibliotecología"
+  },
+  {
+    "id": 9,
+    "title": "Redes y seguridad",
+    "author": "Equipo Biblioteca",
+    "category": "Informática"
+  },
+  {
+    "id": 10,
+    "title": "Introducción a Node.js",
+    "author": "Equipo Biblioteca",
+    "category": "Desarrollo web"
+  }
+]

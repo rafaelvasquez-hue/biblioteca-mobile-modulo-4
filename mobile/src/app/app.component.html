@@ -1,0 +1,20 @@
+<GridLayout rows="auto,*,auto" class="shell">
+  <StackLayout row="0" class="header">
+    <Label text="Biblioteca Mobile" class="brand"></Label>
+    <Label text="PROYECTO DEL MÓDULO 4" class="eyebrow"></Label>
+  </StackLayout>
+  <GridLayout row="1" [ngSwitch]="tab">
+    <ns-home *ngSwitchCase="'home'"></ns-home>
+    <ns-search *ngSwitchCase="'search'"></ns-search>
+    <ns-favorites *ngSwitchCase="'favorites'"></ns-favorites>
+    <ns-native-tools *ngSwitchCase="'native'"></ns-native-tools>
+    <ns-settings *ngSwitchCase="'settings'"></ns-settings>
+  </GridLayout>
+  <GridLayout row="2" columns="*,*,*,*,*" class="nav">
+    <Button col="0" automationText="tab-home" text="Inicio" (tap)="tab='home'" [class.selected]="tab==='home'"></Button>
+    <Button col="1" text="Buscar" (tap)="tab='search'" [class.selected]="tab==='search'"></Button>
+    <Button col="2" text="Favoritos" (tap)="tab='favorites'" [class.selected]="tab==='favorites'"></Button>
+    <Button col="3" automationText="tab-modulo4" text="Mód. 4" (tap)="tab='native'" [class.selected]="tab==='native'"></Button>
+    <Button col="4" text="Ajustes" (tap)="tab='settings'" [class.selected]="tab==='settings'"></Button>
+  </GridLayout>
+</GridLayout>

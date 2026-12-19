@@ -1,0 +1,21 @@
+node_modules/
+platforms/
+.gradle/
+.angular/
+coverage/
+*.apk
+*.aab
+*.ipa
+*.jks
+*.keystore
+*.p12
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+
+# Configuración personal (no publicar ni tokens ni credenciales)
+mobile/App_Resources/Android/src/google-services.json
+mobile/App_Resources/Android/src/main/res/values/google_maps_key.xml
+mobile/App_Resources/iOS/GoogleService-Info.plist

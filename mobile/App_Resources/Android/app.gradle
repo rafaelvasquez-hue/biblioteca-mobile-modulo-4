@@ -1,0 +1,7 @@
+android {
+    defaultConfig {
+        minSdkVersion 23
+        versionCode 4
+        versionName "4.0.0"
+    }
+}
