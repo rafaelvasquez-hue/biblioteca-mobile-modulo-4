@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { ImageSource, knownFolders, path } from '@nativescript/core';
+import { ImageSource, knownFolders, path, Utils } from '@nativescript/core';
 import * as camera from '@nativescript/camera';
 import { shareImage, shareText } from '@nativescript/social-share';
 import { GoogleMap, Marker } from '@nativescript/google-maps';
@@ -41,6 +41,7 @@ import { NotificationsService } from '../services/notifications.service';
       <Label text="Biblioteca de referencia" class="book-title"></Label>
       <Label text="Biblioteca Nacional del Perú • San Borja, Lima" textWrap="true" class="muted"></Label>
       <Button automationText="open-map" [isEnabled]="false" [text]="showMap ? 'Ocultar mapa' : 'Abrir Google Maps'" class="primary" (tap)="toggleMap()"></Button>
+      <Button text="Ver ubicacion en Google Maps" class="secondary" (tap)="openExternalMap()"></Button>
       <MapView *ngIf="showMap" height="300" [lat]="latitude" [lng]="longitude" [zoom]="15" (ready)="mapReady($event)"></MapView>
       <Label [text]="mapStatus" textWrap="true" class="muted"></Label>
     </StackLayout>
@@ -95,6 +96,8 @@ export class NativeToolsComponent {
     try { shareImage(this.photo); }
     catch (err) { this.notifications.toast('No se pudo compartir la fotografía: ' + String(err)); }
   }
+
+  openExternalMap(): void { Utils.openUrl('https://www.google.com/maps/search/?api=1&query=Biblioteca%20Nacional%20del%20Per%C3%BA%20San%20Borja%20Lima'); }
 
   toggleMap(): void {
     this.showMap = !this.showMap;
